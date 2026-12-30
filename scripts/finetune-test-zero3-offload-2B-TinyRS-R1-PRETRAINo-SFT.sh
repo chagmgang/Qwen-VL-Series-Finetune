@@ -6,7 +6,7 @@
 # MODEL_NAME="Qwen/Qwen2.5-VL-7B-Instruct"
 # MODEL_NAME="Qwen/Qwen3.5-4B"
 
-MODEL_NAME="KevinCha/Qwen3-VL-2B-Instruct-PRETRAIN1o"
+MODEL_NAME="KevinCha/Qwen3-VL-2B-Instruct-PRETRAINo"
 
 GLOBAL_BATCH_SIZE=128
 BATCH_PER_DEVICE=4
